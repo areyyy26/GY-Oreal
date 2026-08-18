@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribe | GY'Oreal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="subscribe-page">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">GY'Oreal</a>
+            <nav class="site-nav">
+                <a href="index.html">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About Us</a>
+                <a href="tips.html">Tips & Trends</a>
+                <a href="subscribe.html" class="active">Subscribe</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Subscribe to Our Newsletter</h1>
+                <p>Join the GY'Oreal community and receive exclusive beauty tips, product launches, and special offers directly to your inbox.</p>
+                <a href="#newsletter" class="btn">Join Now</a>
+            </div>
+        </section>
+
+        <section id="newsletter" class="section newsletter">
+            <div class="container">
+                <div class="newsletter-card">
+                    <form class="newsletter-form" action="#" method="post" novalidate>
+                        <div class="success-message" id="success-message" role="status">
+                            Thank you for subscribing! Welcome to the GY'Oreal family. Check your email for a confirmation message.
+                        </div>
+
+                        <label class="form-group">
+                            Full Name *
+                            <input id="full-name" type="text" name="name" placeholder="Enter your full name" required>
+                            <span class="error-message" id="name-error">Full name is required.</span>
+                        </label>
+
+                        <label class="form-group">
+                            Email Address *
+                            <input id="email" type="email" name="email" placeholder="your.email@example.com" required>
+                            <span class="error-message" id="email-error">Email must contain @ symbol.</span>
+                        </label>
+
+                        <label class="form-group">
+                            Preferred Product Category *
+                            <select id="category" name="category" required>
+                                <option value="">Select a category</option>
+                                <option value="lips">Lipstick & Lip Care</option>
+                                <option value="eyes">Eyes & Eyeshadow</option>
+                                <option value="skin">Foundation & Concealer</option>
+                                <option value="skincare">Skincare</option>
+                                <option value="brushes">Brushes & Tools</option>
+                                <option value="fragrance">Fragrance</option>
+                            </select>
+                            <span class="error-message" id="category-error">Please select a product category.</span>
+                        </label>
+
+                        <fieldset class="field-group frequency-group">
+                            <legend>Newsletter Frequency *</legend>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" name="frequency" value="daily">
+                                    Daily
+                                </label>
+                                <label>
+                                    <input type="radio" name="frequency" value="weekly">
+                                    Weekly
+                                </label>
+                                <label>
+                                    <input type="radio" name="frequency" value="monthly">
+                                    Monthly
+                                </label>
+                            </div>
+                            <span class="error-message" id="frequency-error">Please select a newsletter frequency.</span>
+                        </fieldset>
+
+                        <label class="checkbox-group" id="consent-group">
+                            <input id="consent" type="checkbox" name="consent">
+                            I agree to the Terms of Service and Privacy Policy *
+                        </label>
+                        <span class="error-message" id="consent-error">You must agree to the Terms and Privacy Policy.</span>
+
+                        <button type="submit" class="btn subscribe-btn">Subscribe</button>
+                        <div class="success-message" id="success-message" role="status">
+                            Thank you for subscribing! Welcome to the GY'Oreal family. Check your email for a confirmation message.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="section benefits">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Subscriber Benefits</h2>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <h3>Exclusive Offers</h3>
+                        <p>Be the first to access special promotions and subscriber-only discounts.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Beauty Tips</h3>
+                        <p>Receive expert makeup tips and tutorials delivered to your inbox.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>New Launches</h3>
+                        <p>Get early access to new product launches before they hit the shelves.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>GY' Oreal</h4>
+                    <p>Elevating beauty with elegance and sophistication. Where luxury meets artistry.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="about.html">About Us</a>
+                    <a href="tips.html">Tips & Trends</a>
+                    <a href="subscribe.html">Subscribe</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <a href="mailto:info@gyoreal.com">info@gyoreal.com</a>
+                    <a href="tel:+1234567890">+1 (234) 567-890</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <a href="https://www.instagram.com/gyoreal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.facebook.com/gyoreal/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://twitter.com/gyoreal" target="_blank" rel="noopener noreferrer">Twitter</a>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 GY' Oreal. All rights reserved.</div>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
